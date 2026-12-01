@@ -164,3 +164,4 @@ const helpElves = (idList) => {
 };
 
 console.log('helpElves -->', helpElves(puzzleInput));
+// { partOne: 689672100, partTwo: 157068288
